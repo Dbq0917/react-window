@@ -18,6 +18,7 @@ export const routes = {
   "/list/imperative-handle": lazy(
     () => import("./routes/list/ImperativeApiRoute")
   ),
+  "/log-console": lazy(() => import("./routes/log-console/LogConsoleRoute")),
   "/list/aria-roles": lazy(() => import("./routes/list/AriaRolesRoute")),
   "/list/tabular-data": lazy(() => import("./routes/tables/TabularDataRoute")),
   "/list/tabular-data-aria-roles": lazy(

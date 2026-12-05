@@ -63,7 +63,8 @@ const nav: NavConfig<Path | DefaultPath> = [
       { path: "/list/scroll-to-row", title: "Scroll to row" },
       { path: "/list/aria-roles", title: "ARIA roles" },
       { path: "/list/props", title: "List props" },
-      { path: "/list/imperative-handle", title: "Imperative handle" }
+      { path: "/list/imperative-handle", title: "Imperative handle" },
+      { path: "/log-console", title: "Log console (position restore)" }
     ]
   },
   {
